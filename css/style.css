@@ -1,0 +1,837 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  width: 100%;
+  background: #1b0d06;
+  padding: 15px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+
+  .head {
+    width: 70%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    .logo {
+      color: #ff942b;
+      font-size: 1.5rem;
+      font-weight: 800;
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 45px;
+
+      a {
+        color: #b8aaa1;
+        font-size: 0.8rem;
+        text-decoration: none;
+        position: relative;
+        transition: 0.3s;
+
+        &:hover {
+          color: #ff942b;
+        }
+
+        &.active {
+          color: #ff942b;
+        }
+      }
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      .menu-icon {
+        display: none;
+        color: #ff942b;
+      }
+      .login-btn {
+        background: linear-gradient(90deg, #ffad26, #ff5722);
+        color: white;
+        text-decoration: none;
+        padding: 9px 34px;
+        border-radius: 30px;
+        font-size: 0.8rem;
+        white-space: nowrap;
+      }
+
+      .basket-btn {
+        width: 38px;
+        height: 38px;
+        border: 1px solid #ff942b;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #ff942b;
+        text-decoration: none;
+      }
+    }
+  }
+  .middle {
+    width: 80%;
+    min-height: 70vh;
+    padding: 4%;
+
+    .container {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+
+      .left {
+        width: 50%;
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+
+        h1 {
+          color: white;
+          font-size: 350%;
+          line-height: 1.1;
+          font-weight: 800;
+
+          i {
+            color: #ff542c;
+          }
+        }
+
+        p {
+          color: #aaa;
+          font-size: 95%;
+          line-height: 1.7;
+          width: 85%;
+        }
+
+        .cooking {
+          display: flex;
+          flex-direction: column;
+          gap: 10px;
+
+          span {
+            color: #aaa;
+            font-size: 90%;
+          }
+
+          .video {
+            width: 35%;
+
+            overflow: hidden;
+            border-radius: 15px;
+            cursor: pointer;
+
+            img {
+              width: 100%;
+              height: 100%;
+              object-fit: cover;
+            }
+          }
+        }
+
+        .buttons {
+          display: flex;
+          align-items: center;
+          margin-top: 10px;
+
+          a {
+            text-decoration: none;
+            color: white;
+            padding: 12px 35px;
+            border: 1px solid #ff542c;
+            border-radius: 30px;
+            font-size: 90%;
+            transition: 0.3s;
+
+            &:first-child {
+              background: #ff542c;
+            }
+
+            &:last-child {
+              color: #ff542c;
+            }
+
+            &:hover {
+              background: white;
+              color: #ff542c;
+            }
+          }
+        }
+      }
+
+      .right {
+        width: 50%;
+        height: 90vh;
+
+        img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          border-radius: 30px;
+        }
+      }
+    }
+  }
+}
+
+main {
+  width: 100%;
+  background: #180900;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  .about-section {
+    width: 80%;
+
+    padding: 50px 5%;
+
+    .about-container {
+      max-width: 100%;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 50px;
+    }
+
+    .about-content {
+      color: #fff;
+
+      h2 {
+        font-size: 200%;
+        font-weight: 700;
+        margin-bottom: 15px;
+      }
+
+      p {
+        color: #b9aaa0;
+        font-size: 100%;
+        line-height: 1.6;
+        max-width: 80%;
+      }
+
+      .about-pizzas {
+        margin: 25px 0;
+
+        img {
+          width: 100%;
+          max-width: 85%;
+          height: auto;
+          object-fit: contain;
+        }
+      }
+    }
+
+    .about-image {
+      img {
+        width: 100%;
+        height: 450%;
+        object-fit: cover;
+        border-radius: 12px;
+        display: block;
+      }
+
+      .about-bag {
+        position: absolute;
+        bottom: -6%;
+        left: -7%;
+        font-size: 65%;
+        transform: rotate(-15deg);
+      }
+    }
+  }
+}
+
+footer {
+  width: 100%;
+  background: #180900;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  .footer-section {
+    width: 80%;
+    padding: 45px 5% 25px;
+
+    .footer-container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .footer-top {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr 1.2fr 1fr 1fr;
+      gap: 30px;
+      align-items: start;
+      margin-bottom: 70px;
+    }
+
+    .footer-logo {
+      a {
+        color: #ff9b32;
+        text-decoration: none;
+        font-size: 180%;
+        font-weight: 800;
+      }
+    }
+
+    .footer-column {
+      h3 {
+        color: #b9aaa0;
+        font-size: 100%;
+        font-weight: 400;
+        margin-bottom: 15px;
+      }
+
+      ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+
+        li {
+          margin-bottom: 10px;
+
+          a {
+            color: #74665d;
+            text-decoration: none;
+            font-size: 90%;
+            transition: 0.3s;
+
+            &:hover {
+              color: #ff9b32;
+            }
+          }
+        }
+      }
+    }
+
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      .footer-phone {
+        a {
+          color: #ff9b32;
+          text-decoration: none;
+          font-size: 100%;
+        }
+      }
+
+      .footer-socials {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+
+        a {
+          color: #ff9b32;
+          font-size: 120%;
+          transition: 0.3s;
+
+          &:hover {
+            color: #fff;
+            transform: translateY(-3px);
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 1024px) {
+  header {
+    .head {
+      width: 90%;
+
+      .nav-links {
+        gap: 25px;
+      }
+    }
+
+    .middle {
+      width: 90%;
+
+      .container {
+        gap: 25px;
+
+        .left {
+          h1 {
+            font-size: 280%;
+          }
+        }
+
+        .right {
+          height: 65vh;
+        }
+      }
+    }
+  }
+  main {
+    .about-section {
+      width: 90%;
+      padding: 40px 3%;
+
+      .about-container {
+        gap: 30px;
+      }
+
+      .about-content {
+        h2 {
+          font-size: 170%;
+        }
+
+        p {
+          max-width: 95%;
+        }
+      }
+    }
+  }
+  footer {
+    .footer-section {
+      .footer-top {
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 35px;
+      }
+    }
+  }
+}
+@media (max-width: 900px) {
+  header {
+    .head {
+      .logo {
+        font-size: 1.3rem;
+      }
+
+      .nav-links {
+        gap: 18px;
+
+        a {
+          font-size: 75%;
+        }
+      }
+
+      .nav-actions {
+        .login-btn {
+          padding: 9px 22px;
+        }
+      }
+    }
+
+    .middle {
+      .container {
+        .left {
+          h1 {
+            font-size: 240%;
+          }
+
+          p {
+            width: 100%;
+            font-size: 85%;
+          }
+
+          .cooking {
+            .video {
+              width: 50%;
+            }
+          }
+
+          .buttons {
+            a {
+              padding: 10px 22px;
+            }
+          }
+        }
+
+        .right {
+          height: 55vh;
+        }
+      }
+    }
+  }
+  main {
+    .about-section {
+      width: 95%;
+
+      .about-container {
+        gap: 25px;
+      }
+
+      .about-content {
+        h2 {
+          font-size: 150%;
+        }
+
+        p {
+          font-size: 90%;
+        }
+      }
+    }
+  }
+  footer {
+    .footer-section {
+      .footer-top {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+      }
+
+      .footer-logo {
+        a {
+          font-size: 160%;
+        }
+      }
+    }
+  }
+}
+@media (max-width: 720px) {
+  header {
+    .head {
+      width: 90%;
+
+      .nav-links {
+        display: none;
+      }
+
+      .nav-actions {
+        .menu-icon {
+          display: block;
+          font-size: 1.3rem;
+          cursor: pointer;
+        }
+      }
+    }
+
+    .middle {
+      width: 90%;
+      min-height: 65vh;
+      padding: 4% 0;
+
+      .container {
+        gap: 20px;
+
+        .left {
+          width: 52%;
+          gap: 18px;
+
+          h1 {
+            font-size: 210%;
+          }
+
+          p {
+            font-size: 80%;
+          }
+
+          .cooking {
+            .video {
+              width: 65%;
+            }
+          }
+
+          .buttons {
+            a {
+              padding: 10px 16px;
+              font-size: 80%;
+            }
+          }
+        }
+
+        .right {
+          width: 48%;
+          height: 45vh;
+
+          img {
+            border-radius: 20px;
+          }
+        }
+      }
+    }
+  }
+  main {
+    .about-section {
+      width: 100%;
+      padding: 40px 5%;
+
+      .about-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+      }
+
+      .about-content {
+        h2 {
+          font-size: 180%;
+        }
+
+        p {
+          max-width: 100%;
+        }
+
+        .about-pizzas img {
+          max-width: 75%;
+        }
+      }
+
+      .about-image {
+        width: 100%;
+
+        img {
+          height: 350px;
+        }
+      }
+    }
+  }
+  footer {
+    .footer-section {
+      padding: 40px 5% 25px;
+
+      .footer-top {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+        margin-bottom: 50px;
+      }
+    }
+  }
+}
+
+@media (max-width: 600px) {
+  header {
+    .middle {
+      .container {
+        flex-direction: column-reverse;
+        align-items: flex-start;
+        gap: 35px;
+
+        .left {
+          width: 100%;
+
+          h1 {
+            font-size: 250%;
+          }
+
+          p {
+            width: 90%;
+            font-size: 90%;
+          }
+
+          .cooking {
+            .video {
+              width: 45%;
+            }
+          }
+        }
+
+        .right {
+          width: 100%;
+          height: 55vh;
+        }
+      }
+    }
+  }
+  main {
+    .about-section {
+      padding: 35px 5%;
+
+      .about-container {
+        gap: 25px;
+      }
+
+      .about-content {
+        h2 {
+          font-size: 160%;
+        }
+
+        p {
+          font-size: 90%;
+        }
+
+        .about-pizzas {
+          margin: 20px 0;
+
+          img {
+            max-width: 90%;
+          }
+        }
+      }
+
+      .about-image {
+        img {
+          height: 300px;
+        }
+      }
+    }
+  }
+  footer {
+    .footer-section {
+      .footer-top {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+      }
+
+      .footer-column {
+        h3 {
+          font-size: 95%;
+        }
+
+        ul li a {
+          font-size: 85%;
+        }
+      }
+
+      .footer-bottom {
+        .footer-phone a {
+          font-size: 90%;
+        }
+
+        .footer-socials {
+          gap: 10px;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 450px) {
+  header {
+    .head {
+      .logo {
+        font-size: 1.2rem;
+      }
+
+      .nav-actions {
+        gap: 10px;
+
+        .login-btn {
+          padding: 8px 18px;
+          font-size: 75%;
+        }
+
+        .basket-btn {
+          width: 33px;
+          height: 33px;
+        }
+      }
+    }
+
+    .middle {
+      .container {
+        .left {
+          h1 {
+            font-size: 220%;
+          }
+
+          .cooking {
+            .video {
+              width: 60%;
+            }
+          }
+
+          .buttons {
+            a {
+              padding: 10px 18px;
+            }
+          }
+        }
+
+        .right {
+          height: 45vh;
+        }
+      }
+    }
+  }
+  main {
+    .about-section {
+      padding: 30px 4%;
+
+      .about-container {
+        gap: 20px;
+      }
+
+      .about-content {
+        h2 {
+          font-size: 140%;
+        }
+
+        p {
+          font-size: 85%;
+        }
+
+        .about-pizzas img {
+          max-width: 100%;
+        }
+      }
+
+      .about-image {
+        img {
+          height: 250px;
+        }
+
+        .about-bag {
+          font-size: 45%;
+          bottom: -4%;
+          left: -4%;
+        }
+      }
+    }
+  }
+  footer {
+    .footer-section {
+      padding: 35px 5% 20px;
+
+      .footer-top {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px 15px;
+        margin-bottom: 40px;
+      }
+
+      .footer-logo {
+        grid-column: 1 / -1;
+
+        a {
+          font-size: 170%;
+        }
+      }
+
+      .footer-column {
+        h3 {
+          font-size: 90%;
+        }
+
+        ul li {
+          margin-bottom: 8px;
+
+          a {
+            font-size: 80%;
+          }
+        }
+      }
+
+      .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+
+        .footer-phone a {
+          font-size: 90%;
+        }
+
+        .footer-socials {
+          gap: 15px;
+
+          a {
+            font-size: 115%;
+          }
+        }
+      }
+    }
+  }
+}
